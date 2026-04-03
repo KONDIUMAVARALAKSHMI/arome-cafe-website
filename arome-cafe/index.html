@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arôme Café – Specialty Coffee & Artisan Bites</title>
+  <meta name="description" content="Arôme Café serves handcrafted specialty coffee, artisan pastries, and seasonal small plates in a warm, welcoming space. Visit us in the heart of the city.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-icon">☕</span>
+      <span>Arôme</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav__cta">Reserve a Table</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" onclick="closeMenu()">Home</a></li>
+      <li><a href="#menu" onclick="closeMenu()">Menu</a></li>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__grain"></div>
+      <div class="hero__circle hero__circle--1"></div>
+      <div class="hero__circle hero__circle--2"></div>
+      <div class="hero__circle hero__circle--3"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Est. 2018 · Specialty Coffee House</p>
+      <h1 class="hero__title reveal reveal--delay-1">
+        Where Every<br><em>Sip Tells</em><br>a Story
+      </h1>
+      <p class="hero__subtitle reveal reveal--delay-2">
+        Handcrafted brews, artisan pastries &amp; seasonal plates —<br>
+        served with care in the heart of the city.
+      </p>
+      <div class="hero__actions reveal reveal--delay-3">
+        <a href="#menu" class="btn btn--primary">Explore Menu</a>
+        <a href="#about" class="btn btn--ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+    <div class="hero__badge">
+      <div class="hero__badge-inner">
+        <span>Open</span>
+        <span class="hero__badge-dot"></span>
+        <span>Today</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Single Origin Espresso</span>
+      <span class="marquee__sep">✦</span>
+      <span>Cold Brew</span>
+      <span class="marquee__sep">✦</span>
+      <span>Artisan Pastries</span>
+      <span class="marquee__sep">✦</span>
+      <span>Seasonal Specials</span>
+      <span class="marquee__sep">✦</span>
+      <span>Pour Over Coffee</span>
+      <span class="marquee__sep">✦</span>
+      <span>Organic Teas</span>
+      <span class="marquee__sep">✦</span>
+      <span>Avocado Toast</span>
+      <span class="marquee__sep">✦</span>
+      <span>Matcha Latte</span>
+      <span class="marquee__sep">✦</span>
+      <span>Single Origin Espresso</span>
+      <span class="marquee__sep">✦</span>
+      <span>Cold Brew</span>
+      <span class="marquee__sep">✦</span>
+      <span>Artisan Pastries</span>
+      <span class="marquee__sep">✦</span>
+      <span>Seasonal Specials</span>
+      <span class="marquee__sep">✦</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-card fade-in">
+          <span class="stat-card__num">6+</span>
+          <span class="stat-card__label">Years of Craft</span>
+        </div>
+        <div class="stat-card fade-in">
+          <span class="stat-card__num">40+</span>
+          <span class="stat-card__label">Menu Items</span>
+        </div>
+        <div class="stat-card fade-in">
+          <span class="stat-card__num">12</span>
+          <span class="stat-card__label">Coffee Origins</span>
+        </div>
+        <div class="stat-card fade-in">
+          <span class="stat-card__num">4.9★</span>
+          <span class="stat-card__label">Average Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">What We Serve</p>
+        <h2 class="section-title">Our <em>Menu</em></h2>
+        <p class="section-desc">Sourced from the world's finest origins, prepared with precision and passion.</p>
+      </div>
+      <div class="menu__tabs fade-in">
+        <button class="menu__tab active" data-tab="coffee">Coffee</button>
+        <button class="menu__tab" data-tab="food">Food</button>
+        <button class="menu__tab" data-tab="drinks">Drinks</button>
+        <button class="menu__tab" data-tab="pastry">Pastry</button>
+      </div>
+
+      <!-- COFFEE -->
+      <div class="menu__panel active" data-panel="coffee">
+        <div class="menu__grid">
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">☕</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Signature Espresso</h3>
+                <span class="menu-item__price">₹120</span>
+              </div>
+              <p>Double shot, Ethiopian Yirgacheffe beans, velvety crema.</p>
+              <span class="menu-item__tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🥛</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Arôme Latte</h3>
+                <span class="menu-item__price">₹160</span>
+              </div>
+              <p>House espresso, steamed whole milk, optional vanilla syrup.</p>
+              <span class="menu-item__tag">Staff Pick</span>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🧊</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Cold Brew</h3>
+                <span class="menu-item__price">₹180</span>
+              </div>
+              <p>18-hour slow-steeped, served over large ice cubes.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🍵</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Matcha Latte</h3>
+                <span class="menu-item__price">₹170</span>
+              </div>
+              <p>Ceremonial-grade Japanese matcha, oat milk, light honey.</p>
+              <span class="menu-item__tag">Trending</span>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">☕</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Pour Over</h3>
+                <span class="menu-item__price">₹200</span>
+              </div>
+              <p>Single-origin, Chemex brewed, chosen by our head barista.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🍫</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Mocha</h3>
+                <span class="menu-item__price">₹180</span>
+              </div>
+              <p>Espresso, 70% dark chocolate, steamed milk, cocoa dust.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOD -->
+      <div class="menu__panel" data-panel="food">
+        <div class="menu__grid">
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🥑</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Avocado Toast</h3>
+                <span class="menu-item__price">₹220</span>
+              </div>
+              <p>Sourdough, smashed avocado, poached egg, chili flakes.</p>
+              <span class="menu-item__tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🥗</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Mezze Plate</h3>
+                <span class="menu-item__price">₹280</span>
+              </div>
+              <p>Hummus, pita, olives, feta, roasted peppers, fresh herbs.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🥐</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Croque Monsieur</h3>
+                <span class="menu-item__price">₹260</span>
+              </div>
+              <p>Béchamel, gruyère, ham on toasted brioche, side greens.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🥣</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Granola Bowl</h3>
+                <span class="menu-item__price">₹190</span>
+              </div>
+              <p>House granola, Greek yogurt, seasonal berries, honey drizzle.</p>
+              <span class="menu-item__tag">Healthy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu__panel" data-panel="drinks">
+        <div class="menu__grid">
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🌸</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Rose Lemonade</h3>
+                <span class="menu-item__price">₹140</span>
+              </div>
+              <p>House-made rose syrup, fresh lemon, sparkling water.</p>
+              <span class="menu-item__tag">Summer Hit</span>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🫧</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Sparkling Water</h3>
+                <span class="menu-item__price">₹80</span>
+              </div>
+              <p>Still or sparkling, served chilled with a slice of citrus.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🍊</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Fresh OJ</h3>
+                <span class="menu-item__price">₹120</span>
+              </div>
+              <p>Cold-pressed Valencia oranges, squeezed to order.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🫖</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Darjeeling Tea</h3>
+                <span class="menu-item__price">₹110</span>
+              </div>
+              <p>First-flush Darjeeling, loose leaf, served in a glass teapot.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASTRY -->
+      <div class="menu__panel" data-panel="pastry">
+        <div class="menu__grid">
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🥐</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Butter Croissant</h3>
+                <span class="menu-item__price">₹90</span>
+              </div>
+              <p>72-hour laminated dough, French butter, baked fresh daily.</p>
+              <span class="menu-item__tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🍰</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Basque Cheesecake</h3>
+                <span class="menu-item__price">₹150</span>
+              </div>
+              <p>Creamy, burnt-top, San Sebastian style, served with berry coulis.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🍩</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Kouign-Amann</h3>
+                <span class="menu-item__price">₹130</span>
+              </div>
+              <p>Caramelized Breton pastry, flaky, buttery, sugar-crusted.</p>
+            </div>
+          </div>
+          <div class="menu-item fade-in">
+            <div class="menu-item__emoji">🍫</div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3>Pain au Chocolat</h3>
+                <span class="menu-item__price">₹110</span>
+              </div>
+              <p>Dark chocolate baton wrapped in buttery croissant dough.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__bg-text">ARÔME</div>
+    <div class="container about__inner">
+      <div class="about__visual fade-in">
+        <div class="about__img-wrap">
+          <div class="about__img-blob"></div>
+          <div class="about__img-card">
+            <div class="about__img-icon">☕</div>
+            <p class="about__img-quote">"Coffee is not just a drink — it's a ritual."</p>
+            <span class="about__img-attr">— Chef Priya Sharma, Founder</span>
+          </div>
+        </div>
+        <div class="about__floater about__floater--1">
+          <span>🏆</span>
+          <span>Best Café 2024</span>
+        </div>
+        <div class="about__floater about__floater--2">
+          <span>🌱</span>
+          <span>100% Organic</span>
+        </div>
+      </div>
+      <div class="about__text fade-in">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Born from a <em>Passion</em> for Craft</h2>
+        <p>
+          Arôme was founded in 2018 by Priya Sharma, a coffee-obsessed chef who spent three years
+          travelling through Ethiopia, Colombia, and Japan, learning the art and science of specialty coffee.
+        </p>
+        <p>
+          She returned home with one dream: to create a space where every guest feels unhurried,
+          welcomed, and delighted — from the first sip to the last crumb.
+        </p>
+        <p>
+          Today, Arôme is a beloved neighbourhood institution — a place where remote workers,
+          first dates, old friends, and quiet mornings all find their rhythm.
+        </p>
+        <div class="about__values">
+          <div class="about__value">
+            <span class="about__value-icon">🌿</span>
+            <div>
+              <strong>Ethically Sourced</strong>
+              <p>Direct trade with farmers in 12 countries</p>
+            </div>
+          </div>
+          <div class="about__value">
+            <span class="about__value-icon">♻️</span>
+            <div>
+              <strong>Sustainably Run</strong>
+              <p>Zero single-use plastics, compostable packaging</p>
+            </div>
+          </div>
+          <div class="about__value">
+            <span class="about__value-icon">👨‍🍳</span>
+            <div>
+              <strong>Made from Scratch</strong>
+              <p>Everything baked and brewed fresh daily</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--primary">Visit Us Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">What Guests Say</p>
+        <h2 class="section-title">Real <em>Reviews</em></h2>
+      </div>
+      <div class="testimonials__grid fade-in">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"The pour-over changed my life. I didn't know coffee could taste this clean and complex. Now I come every single morning."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">RK</div>
+            <div>
+              <strong>Rahul K.</strong>
+              <span>Google Review</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Arôme is my favourite spot in the city. The croissants are better than anything I had in Paris. The vibes? Unmatched."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">SJ</div>
+            <div>
+              <strong>Sneha J.</strong>
+              <span>Instagram Review</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"I work from here 3 days a week. Fast wifi, great coffee, and they actually know my order by heart. 10/10, always."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AM</div>
+            <div>
+              <strong>Aditya M.</strong>
+              <span>Zomato Review</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">The Arôme Life</p>
+        <h2 class="section-title">Our <em>Space</em></h2>
+      </div>
+    </div>
+    <div class="gallery__masonry fade-in">
+
+      <!-- 1: Latte Art (tall) -->
+      <div class="gallery__item gallery__item--tall">
+        <svg viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+          <defs>
+            <radialGradient id="g1a" cx="50%" cy="40%" r="60%"><stop offset="0%" stop-color="#d4a060"/><stop offset="100%" stop-color="#5a2e0a"/></radialGradient>
+            <radialGradient id="g1b" cx="50%" cy="50%" r="40%"><stop offset="0%" stop-color="#f5e6c8" stop-opacity="0.95"/><stop offset="100%" stop-color="#c8843a" stop-opacity="0.2"/></radialGradient>
+          </defs>
+          <!-- bg -->
+          <rect width="400" height="560" fill="url(#g1a)"/>
+          <!-- table surface -->
+          <ellipse cx="200" cy="420" rx="180" ry="60" fill="#3a1a06" opacity="0.7"/>
+          <!-- cup body -->
+          <path d="M130 260 Q130 360 200 370 Q270 360 270 260 Z" fill="#f9f0e0"/>
+          <path d="M130 260 Q130 270 200 278 Q270 270 270 260 Z" fill="#e8d8c0"/>
+          <!-- saucer -->
+          <ellipse cx="200" cy="375" rx="90" ry="18" fill="#e8d8c0"/>
+          <ellipse cx="200" cy="372" rx="80" ry="14" fill="#f0e4cc"/>
+          <!-- handle -->
+          <path d="M270 290 Q310 290 310 320 Q310 350 270 350" stroke="#e0cca0" stroke-width="14" fill="none" stroke-linecap="round"/>
+          <!-- coffee surface -->
+          <ellipse cx="200" cy="268" rx="62" ry="14" fill="#4a2008"/>
+          <!-- latte art heart -->
+          <g transform="translate(200,268)">
+            <path d="M0,-8 C-14,-20 -32,-12 -32,4 C-32,18 -18,28 0,38 C18,28 32,18 32,4 C32,-12 14,-20 0,-8 Z" fill="#d4956a" opacity="0.85"/>
+            <path d="M0,-4 C-8,-12 -20,-8 -20,2 C-20,10 -10,17 0,22 C10,17 20,10 20,2 C20,-8 8,-12 0,-4 Z" fill="#f0c898" opacity="0.7"/>
+          </g>
+          <!-- steam lines -->
+          <path d="M175 245 Q170 230 178 215 Q186 200 180 185" stroke="#fff" stroke-width="2.5" fill="none" opacity="0.35" stroke-linecap="round"/>
+          <path d="M200 240 Q195 223 203 207 Q211 191 205 175" stroke="#fff" stroke-width="2.5" fill="none" opacity="0.35" stroke-linecap="round"/>
+          <path d="M225 245 Q220 230 228 215 Q236 200 230 185" stroke="#fff" stroke-width="2.5" fill="none" opacity="0.35" stroke-linecap="round"/>
+          <!-- ambient light -->
+          <ellipse cx="200" cy="100" rx="120" ry="80" fill="#f5c878" opacity="0.06"/>
+          <!-- grain overlay -->
+          <rect width="400" height="560" fill="url(#grain)" opacity="0.08"/>
+        </svg>
+        <div class="gallery__overlay"><span>☕ Latte Art</span></div>
+      </div>
+
+      <!-- 2: Garden Corner -->
+      <div class="gallery__item">
+        <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+          <defs>
+            <linearGradient id="g2a" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a3a1a"/><stop offset="100%" stop-color="#0d1f0d"/></linearGradient>
+          </defs>
+          <rect width="400" height="280" fill="url(#g2a)"/>
+          <!-- sunlight beam -->
+          <path d="M320 0 L400 0 L400 180 Z" fill="#f5d878" opacity="0.06"/>
+          <!-- back wall -->
+          <rect x="0" y="60" width="400" height="220" fill="#1e2e1a" opacity="0.8"/>
+          <!-- wooden floor -->
+          <rect x="0" y="200" width="400" height="80" fill="#3a2010" opacity="0.9"/>
+          <line x1="0" y1="210" x2="400" y2="210" stroke="#2a1508" stroke-width="1.5" opacity="0.5"/>
+          <line x1="0" y1="225" x2="400" y2="225" stroke="#2a1508" stroke-width="1.5" opacity="0.5"/>
+          <!-- big plant pot left -->
+          <ellipse cx="70" cy="205" rx="38" ry="10" fill="#2a1508"/>
+          <rect x="45" y="170" width="50" height="36" rx="6" fill="#4a2e18"/>
+          <path d="M70 170 Q50 140 30 110 Q50 125 70 155 Q90 125 110 110 Q90 140 70 170Z" fill="#2d5c1a"/>
+          <path d="M70 160 Q55 135 40 115 Q58 130 70 150 Q82 130 100 115 Q85 135 70 160Z" fill="#3a7a22"/>
+          <path d="M70 155 Q58 140 50 128" stroke="#4a9a2a" stroke-width="2" fill="none"/>
+          <path d="M70 155 Q82 140 90 128" stroke="#4a9a2a" stroke-width="2" fill="none"/>
+          <!-- small plant right -->
+          <ellipse cx="340" cy="205" rx="25" ry="7" fill="#2a1508"/>
+          <rect x="322" y="178" width="36" height="28" rx="5" fill="#5a3820"/>
+          <path d="M340 178 Q320 155 305 138 Q322 150 340 168 Q358 150 375 138 Q360 155 340 178Z" fill="#2d5c1a"/>
+          <!-- table -->
+          <rect x="120" y="165" width="160" height="10" rx="4" fill="#6b3a18"/>
+          <rect x="130" y="175" width="8" height="35" rx="3" fill="#5a2e10"/>
+          <rect x="262" y="175" width="8" height="35" rx="3" fill="#5a2e10"/>
+          <!-- coffee on table -->
+          <ellipse cx="190" cy="165" rx="18" ry="5" fill="#3a1a08"/>
+          <rect x="176" y="148" width="28" height="17" rx="3" fill="#f0e0c0"/>
+          <ellipse cx="190" cy="148" rx="12" ry="3" fill="#2a1008"/>
+          <!-- fairy lights -->
+          <line x1="0" y1="75" x2="400" y2="80" stroke="#f5d878" stroke-width="1" opacity="0.4"/>
+          <circle cx="30" cy="76" r="3" fill="#f5e080" opacity="0.8"/>
+          <circle cx="80" cy="77" r="3" fill="#f5e080" opacity="0.8"/>
+          <circle cx="130" cy="76" r="3" fill="#f5e080" opacity="0.8"/>
+          <circle cx="180" cy="78" r="3" fill="#f5e080" opacity="0.8"/>
+          <circle cx="230" cy="77" r="3" fill="#f5e080" opacity="0.8"/>
+          <circle cx="280" cy="76" r="3" fill="#f5e080" opacity="0.8"/>
+          <circle cx="330" cy="78" r="3" fill="#f5e080" opacity="0.8"/>
+          <circle cx="380" cy="77" r="3" fill="#f5e080" opacity="0.8"/>
+        </svg>
+        <div class="gallery__overlay"><span>🌿 Our Garden Corner</span></div>
+      </div>
+
+      <!-- 3: Morning Pastries -->
+      <div class="gallery__item">
+        <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+          <defs>
+            <radialGradient id="g3a" cx="50%" cy="30%" r="70%"><stop offset="0%" stop-color="#f5deb3"/><stop offset="100%" stop-color="#c8945a"/></radialGradient>
+          </defs>
+          <rect width="400" height="280" fill="url(#g3a)"/>
+          <!-- marble table top -->
+          <rect x="0" y="100" width="400" height="180" fill="#faf6f0"/>
+          <path d="M60 120 Q120 115 160 125 Q200 135 240 120 Q280 108 320 118" stroke="#e8ddd0" stroke-width="1.5" fill="none" opacity="0.7"/>
+          <path d="M40 150 Q100 142 150 155 Q200 168 260 148 Q310 132 380 145" stroke="#e8ddd0" stroke-width="1" fill="none" opacity="0.5"/>
+          <!-- wooden board -->
+          <rect x="60" y="115" width="280" height="155" rx="8" fill="#c8843a" opacity="0.9"/>
+          <rect x="60" y="115" width="280" height="5" rx="3" fill="#e09a50"/>
+          <line x1="60" y1="140" x2="340" y2="140" stroke="#b87830" stroke-width="1" opacity="0.4"/>
+          <line x1="60" y1="165" x2="340" y2="165" stroke="#b87830" stroke-width="1" opacity="0.4"/>
+          <!-- croissant 1 -->
+          <g transform="translate(120,175) rotate(-20)">
+            <path d="M-45,0 Q-30,-30 0,-32 Q30,-30 45,0 Q30,18 0,20 Q-30,18 -45,0Z" fill="#d4823a"/>
+            <path d="M-35,0 Q-22,-22 0,-24 Q22,-22 35,0" stroke="#c07028" stroke-width="3" fill="none" opacity="0.6"/>
+            <path d="M-35,0 Q-22,14 0,15 Q22,14 35,0" stroke="#b86020" stroke-width="2" fill="none" opacity="0.4"/>
+            <path d="M-40,0 Q-28,-26 0,-28" stroke="#f0a060" stroke-width="2" fill="none" opacity="0.5"/>
+          </g>
+          <!-- pain au choc -->
+          <g transform="translate(240,175)">
+            <rect x="-40" y="-22" width="80" height="44" rx="6" fill="#c87030"/>
+            <rect x="-38" y="-20" width="76" height="5" rx="2" fill="#d88040"/>
+            <rect x="-38" y="-8" width="76" height="5" rx="2" fill="#d88040"/>
+            <rect x="-38" y="4" width="76" height="5" rx="2" fill="#d88040"/>
+            <rect x="-20" y="-22" width="40" height="44" rx="2" fill="#2a1008" opacity="0.8"/>
+          </g>
+          <!-- small cake slice -->
+          <g transform="translate(200,228)">
+            <path d="M-25,-20 L25,-20 L30,15 L-30,15Z" fill="#f5c878"/>
+            <path d="M-25,-20 L25,-20 L22,-12 L-22,-12Z" fill="#fff" opacity="0.9"/>
+            <path d="M-30,15 L30,15 L30,20 L-30,20Z" rx="3" fill="#d4823a"/>
+            <circle cx="-10" cy="-4" r="4" fill="#e84040" opacity="0.8"/>
+            <circle cx="8" cy="-2" r="3" fill="#e84040" opacity="0.8"/>
+          </g>
+          <!-- powdered sugar dots -->
+          <circle cx="100" cy="145" r="2" fill="white" opacity="0.6"/>
+          <circle cx="115" cy="138" r="1.5" fill="white" opacity="0.5"/>
+          <circle cx="290" cy="142" r="2" fill="white" opacity="0.6"/>
+          <circle cx="310" cy="150" r="1.5" fill="white" opacity="0.5"/>
+          <!-- warm morning light -->
+          <rect x="0" y="0" width="400" height="100" fill="#f5d090" opacity="0.3"/>
+        </svg>
+        <div class="gallery__overlay"><span>🥐 Morning Pastries</span></div>
+      </div>
+
+      <!-- 4: Live Jazz Fridays (wide) -->
+      <div class="gallery__item gallery__item--wide">
+        <svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+          <defs>
+            <radialGradient id="g4a" cx="30%" cy="50%" r="60%"><stop offset="0%" stop-color="#2a1508"/><stop offset="100%" stop-color="#0d0805"/></radialGradient>
+            <radialGradient id="spot1" cx="50%" cy="0%" r="60%"><stop offset="0%" stop-color="#f5c850" stop-opacity="0.5"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+          </defs>
+          <rect width="800" height="280" fill="url(#g4a)"/>
+          <!-- stage spotlight -->
+          <path d="M180 0 L80 280 L280 280 Z" fill="#f5c850" opacity="0.07"/>
+          <path d="M200 0 L120 280 L280 280 Z" fill="#f5d870" opacity="0.05"/>
+          <!-- brick wall -->
+          <g opacity="0.25">
+            <rect x="0" y="0" width="800" height="280" fill="none"/>
+            <line x1="0" y1="30" x2="800" y2="30" stroke="#5a3018" stroke-width="8"/>
+            <line x1="0" y1="60" x2="800" y2="60" stroke="#5a3018" stroke-width="8"/>
+            <line x1="0" y1="90" x2="800" y2="90" stroke="#5a3018" stroke-width="8"/>
+            <line x1="0" y1="120" x2="800" y2="120" stroke="#5a3018" stroke-width="8"/>
+            <line x1="0" y1="150" x2="800" y2="150" stroke="#5a3018" stroke-width="8"/>
+            <line x1="0" y1="180" x2="800" y2="180" stroke="#5a3018" stroke-width="8"/>
+          </g>
+          <!-- musician silhouette -->
+          <g transform="translate(185,60)">
+            <!-- head -->
+            <circle cx="0" cy="0" r="18" fill="#1a0a04"/>
+            <!-- body -->
+            <path d="M-20,18 Q-25,80 -22,130 L22,130 Q25,80 20,18Z" fill="#1a0a04"/>
+            <!-- guitar -->
+            <path d="M-5,40 Q-40,50 -45,80 Q-40,110 -10,112 Q20,114 25,84 Q28,54 -5,40Z" fill="#1a0a04"/>
+            <rect x="-6" y="30" width="5" height="60" rx="2" fill="#1a0a04"/>
+            <!-- arm -->
+            <path d="M15,50 Q40,60 50,80" stroke="#1a0a04" stroke-width="10" fill="none" stroke-linecap="round"/>
+            <!-- music notes floating -->
+            <text x="60" y="-10" font-size="22" fill="#f5c850" opacity="0.6">♪</text>
+            <text x="90" y="20" font-size="16" fill="#f5c850" opacity="0.4">♫</text>
+            <text x="50" y="30" font-size="14" fill="#f5c850" opacity="0.3">♩</text>
+          </g>
+          <!-- audience tables -->
+          <g opacity="0.6">
+            <ellipse cx="500" cy="230" rx="50" ry="14" fill="#2a1508"/>
+            <ellipse cx="650" cy="240" rx="45" ry="12" fill="#2a1508"/>
+            <ellipse cx="720" cy="210" rx="35" ry="10" fill="#2a1508"/>
+            <!-- candles on tables -->
+            <rect x="493" y="210" width="6" height="18" rx="2" fill="#f0e0a0"/>
+            <circle cx="496" cy="208" r="4" fill="#f5c030" opacity="0.9"/>
+            <rect x="643" y="222" width="6" height="16" rx="2" fill="#f0e0a0"/>
+            <circle cx="646" cy="220" r="4" fill="#f5c030" opacity="0.9"/>
+          </g>
+          <!-- audience silhouettes -->
+          <ellipse cx="470" cy="215" rx="14" ry="22" fill="#1a0a04" opacity="0.7"/>
+          <ellipse cx="530" cy="210" rx="12" ry="20" fill="#1a0a04" opacity="0.7"/>
+          <ellipse cx="620" cy="220" rx="13" ry="21" fill="#1a0a04" opacity="0.7"/>
+          <ellipse cx="680" cy="225" rx="11" ry="18" fill="#1a0a04" opacity="0.7"/>
+          <!-- warm glow bottom -->
+          <rect x="0" y="220" width="800" height="60" fill="#f5a030" opacity="0.04"/>
+        </svg>
+        <div class="gallery__overlay"><span>🎵 Live Jazz Fridays</span></div>
+      </div>
+
+      <!-- 5: Reading Nook -->
+      <div class="gallery__item">
+        <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+          <defs>
+            <radialGradient id="g5a" cx="70%" cy="30%" r="65%"><stop offset="0%" stop-color="#f5d88a" stop-opacity="0.4"/><stop offset="100%" stop-color="#1a0e05"/></radialGradient>
+          </defs>
+          <rect width="400" height="280" fill="#1a0e05"/>
+          <rect width="400" height="280" fill="url(#g5a)"/>
+          <!-- window light -->
+          <rect x="260" y="0" width="140" height="180" fill="#f5e0a0" opacity="0.08"/>
+          <line x1="330" y1="0" x2="330" y2="180" stroke="#c8a060" stroke-width="3" opacity="0.2"/>
+          <line x1="260" y1="90" x2="400" y2="90" stroke="#c8a060" stroke-width="3" opacity="0.2"/>
+          <!-- bookshelf back wall -->
+          <rect x="0" y="0" width="220" height="280" fill="#2a1a08" opacity="0.8"/>
+          <!-- shelf lines -->
+          <rect x="0" y="70" width="220" height="8" fill="#4a2e10"/>
+          <rect x="0" y="148" width="220" height="8" fill="#4a2e10"/>
+          <rect x="0" y="226" width="220" height="8" fill="#4a2e10"/>
+          <!-- books top shelf -->
+          <rect x="8" y="18" width="18" height="52" rx="2" fill="#c8303a"/>
+          <rect x="28" y="24" width="14" height="46" rx="2" fill="#3a6ac8"/>
+          <rect x="44" y="20" width="20" height="50" rx="2" fill="#2a8a3a"/>
+          <rect x="66" y="26" width="12" height="44" rx="2" fill="#c8a020"/>
+          <rect x="80" y="18" width="16" height="52" rx="2" fill="#7a3080"/>
+          <rect x="98" y="22" width="22" height="48" rx="2" fill="#c86020"/>
+          <rect x="122" y="18" width="14" height="52" rx="2" fill="#205060"/>
+          <rect x="138" y="24" width="18" height="46" rx="2" fill="#a04030"/>
+          <rect x="158" y="20" width="12" height="50" rx="2" fill="#3a5020"/>
+          <rect x="172" y="18" width="20" height="52" rx="2" fill="#806020"/>
+          <!-- books mid shelf -->
+          <rect x="8" y="96" width="22" height="52" rx="2" fill="#4060a0"/>
+          <rect x="32" y="100" width="16" height="48" rx="2" fill="#a04060"/>
+          <rect x="50" y="96" width="14" height="52" rx="2" fill="#20704a"/>
+          <rect x="66" y="102" width="20" height="46" rx="2" fill="#c87830"/>
+          <rect x="88" y="96" width="18" height="52" rx="2" fill="#603080"/>
+          <rect x="108" y="100" width="12" height="48" rx="2" fill="#205870"/>
+          <rect x="122" y="96" width="24" height="52" rx="2" fill="#903838"/>
+          <rect x="148" y="102" width="16" height="46" rx="2" fill="#507840"/>
+          <rect x="166" y="96" width="14" height="52" rx="2" fill="#8a6020"/>
+          <!-- armchair -->
+          <rect x="230" y="170" width="120" height="80" rx="12" fill="#6b3820"/>
+          <rect x="225" y="155" width="130" height="30" rx="8" fill="#7a4228"/>
+          <rect x="225" y="155" width="18" height="95" rx="8" fill="#5a2e18"/>
+          <rect x="337" y="155" width="18" height="95" rx="8" fill="#5a2e18"/>
+          <!-- person reading -->
+          <g transform="translate(290,148)">
+            <circle cx="0" cy="-18" r="16" fill="#c8906a"/>
+            <path d="M-22,0 Q-25,50 -20,70 L20,70 Q25,50 22,0Z" fill="#3a5070"/>
+            <!-- book in hands -->
+            <rect x="-22" y="20" width="44" height="30" rx="3" fill="#f5e8c0"/>
+            <line x1="0" y1="20" x2="0" y2="50" stroke="#c8a060" stroke-width="1.5"/>
+          </g>
+          <!-- lamp glow -->
+          <circle cx="355" cy="100" r="40" fill="#f5d050" opacity="0.08"/>
+          <rect x="348" y="80" width="14" height="60" rx="2" fill="#8a6020"/>
+          <path d="M330 80 L360 40 L390 80Z" fill="#d4a030" opacity="0.7"/>
+        </svg>
+        <div class="gallery__overlay"><span>📚 Reading Nook</span></div>
+      </div>
+
+      <!-- 6: Pour Over Station (tall) -->
+      <div class="gallery__item gallery__item--tall">
+        <svg viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+          <defs>
+            <linearGradient id="g6a" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f5ece0"/><stop offset="100%" stop-color="#d4b090"/></linearGradient>
+            <radialGradient id="g6b" cx="50%" cy="20%" r="50%"><stop offset="0%" stop-color="#f5d890" stop-opacity="0.6"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+          </defs>
+          <rect width="400" height="560" fill="url(#g6a)"/>
+          <rect width="400" height="560" fill="url(#g6b)"/>
+          <!-- counter -->
+          <rect x="0" y="340" width="400" height="220" fill="#3a2010"/>
+          <rect x="0" y="340" width="400" height="12" fill="#5a3820"/>
+          <!-- tiles on counter front -->
+          <g opacity="0.4">
+            <rect x="0" y="355" width="50" height="50" fill="none" stroke="#6b4428" stroke-width="1"/>
+            <rect x="50" y="355" width="50" height="50" fill="none" stroke="#6b4428" stroke-width="1"/>
+            <rect x="100" y="355" width="50" height="50" fill="none" stroke="#6b4428" stroke-width="1"/>
+          </g>
+          <!-- chemex glass body -->
+          <path d="M155,160 L175,310 Q200,330 225,310 L245,160 Z" fill="#f0ebe0" opacity="0.85"/>
+          <!-- chemex filter paper -->
+          <path d="M165,165 L200,230 L235,165 Z" fill="#e8d5b0" opacity="0.9"/>
+          <!-- coffee in chemex -->
+          <path d="M175,280 Q200,295 225,280 L228,310 Q200,328 172,310 Z" fill="#4a2008" opacity="0.8"/>
+          <!-- chemex wood collar -->
+          <rect x="170" y="235" width="60" height="20" rx="6" fill="#8b5e3c"/>
+          <rect x="167" y="238" width="66" height="6" rx="3" fill="#a07040"/>
+          <rect x="167" y="247" width="66" height="6" rx="3" fill="#a07040"/>
+          <!-- handle tie -->
+          <path d="M195,238 Q200,232 205,238" stroke="#c8a060" stroke-width="3" fill="none"/>
+          <!-- chemex stand -->
+          <rect x="188" y="310" width="24" height="30" rx="4" fill="#5a3820"/>
+          <rect x="175" y="337" width="50" height="8" rx="4" fill="#4a2a14"/>
+          <!-- drip drop -->
+          <path d="M200,310 Q199,320 200,325 Q201,320 200,310Z" fill="#2a0e04" opacity="0.7"/>
+          <!-- pour kettle -->
+          <path d="M270,140 Q265,190 268,240 L310,240 Q318,190 315,140Z" fill="#d0c8b8"/>
+          <path d="M270,140 Q290,135 315,140 Q310,148 290,149 Q270,148 270,140Z" fill="#e0d8c8"/>
+          <!-- kettle spout -->
+          <path d="M270,185 Q240,183 232,190 Q228,196 232,200" stroke="#c0b8a8" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <!-- kettle handle -->
+          <path d="M315,160 Q345,158 346,185 Q347,212 315,210" stroke="#c0b8a8" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <!-- steam from kettle -->
+          <path d="M276 135 Q272 118 278 103 Q284 88 279 73" stroke="#ccc" stroke-width="2" fill="none" opacity="0.4" stroke-linecap="round"/>
+          <path d="M291 132 Q287 115 293 100 Q299 85 294 70" stroke="#ccc" stroke-width="2" fill="none" opacity="0.4" stroke-linecap="round"/>
+          <!-- timer / scale on counter -->
+          <rect x="80" y="320" width="70" height="18" rx="4" fill="#1a0e04" opacity="0.7"/>
+          <rect x="85" y="325" width="60" height="8" rx="2" fill="#00c864" opacity="0.8"/>
+          <text x="90" y="332" font-family="monospace" font-size="8" fill="#00c864" opacity="0.9">00:02:34</text>
+          <!-- bag of beans -->
+          <path d="M310,320 Q300,290 310,260 Q330,260 340,290 Q345,320 310,320Z" fill="#5a3010"/>
+          <path d="M315,265 Q325,260 335,265" stroke="#c8a050" stroke-width="2" fill="none" opacity="0.6"/>
+          <text x="305" y="300" font-family="sans-serif" font-size="9" fill="#c8a050" opacity="0.7" transform="rotate(-5,310,295)">ETHIOPIA</text>
+          <!-- window light stripe -->
+          <rect x="320" y="0" width="80" height="340" fill="#f5e8d0" opacity="0.08"/>
+        </svg>
+        <div class="gallery__overlay"><span>🫖 Pour Over Station</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SPECIAL OFFER BAND -->
+  <section class="offer-band">
+    <div class="container offer-band__inner">
+      <div class="offer-band__text fade-in">
+        <p class="section-eyebrow">Limited Time</p>
+        <h2>Morning Special <em>Deal</em></h2>
+        <p>Get any Specialty Coffee + Croissant for just ₹180 — available every weekday 7am–10am.</p>
+        <a href="#contact" class="btn btn--primary">Claim at the Counter</a>
+      </div>
+      <div class="offer-band__card fade-in">
+        <div class="offer-band__card-inner">
+          <p>Morning Combo</p>
+          <div class="offer-band__price">
+            <span class="offer-band__old">₹250</span>
+            <span class="offer-band__new">₹180</span>
+          </div>
+          <p>☕ + 🥐</p>
+          <span class="offer-band__badge">Save ₹70</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info fade-in">
+        <p class="section-eyebrow">Find Us</p>
+        <h2 class="section-title">Come <em>Visit</em></h2>
+        <div class="contact__details">
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>42, Coffee Lane, Banjara Hills,<br>Hyderabad, Telangana – 500034</p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon–Fri: 7:00 AM – 9:00 PM<br>Sat–Sun: 8:00 AM – 10:00 PM</p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>hello@aromecafe.in</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact__ctas">
+          <a href="https://wa.me/919876543210" class="btn btn--whatsapp" target="_blank">
+            <span>💬</span> WhatsApp Us
+          </a>
+          <a href="tel:+919876543210" class="btn btn--call">
+            <span>📞</span> Call Now
+          </a>
+        </div>
+      </div>
+      <div class="contact__form-wrap fade-in">
+        <div class="contact__form-card">
+          <h3>Reserve a Table</h3>
+          <p>Prefer to book in advance? Leave your details and we'll confirm.</p>
+          <form class="contact__form" id="reserveForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="e.g. Rahul Kumar" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+              </div>
+              <div class="form-group">
+                <label for="guests">Guests</label>
+                <select id="guests">
+                  <option>1</option>
+                  <option>2</option>
+                  <option selected>3–4</option>
+                  <option>5–6</option>
+                  <option>7+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="note">Special Requests (optional)</label>
+              <textarea id="note" rows="3" placeholder="Dietary requirements, occasion, etc."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Confirm Reservation</button>
+          </form>
+          <div class="contact__form-success" id="formSuccess">
+            <span>✅</span>
+            <h4>Reservation Received!</h4>
+            <p>We'll WhatsApp you within 30 minutes to confirm.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- MAP PLACEHOLDER -->
+    <div class="map-placeholder fade-in">
+      <div class="map-placeholder__inner">
+        <span class="map-placeholder__pin">📍</span>
+        <p>42, Coffee Lane, Banjara Hills, Hyderabad</p>
+        <a href="https://maps.google.com/?q=Banjara+Hills+Hyderabad" target="_blank" class="btn btn--ghost">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span>☕</span> Arôme Café
+        </div>
+        <p>Where every sip tells a story.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon–Fri: 7am – 9pm</li>
+          <li>Saturday: 8am – 10pm</li>
+          <li>Sunday: 8am – 10pm</li>
+          <li>Public Holidays: 9am – 8pm</li>
+        </ul>
+      </div>
+      <div class="footer__newsletter">
+        <h4>Stay in the loop</h4>
+        <p>New menu drops, events & exclusive offers.</p>
+        <div class="footer__newsletter-form">
+          <input type="email" placeholder="your@email.com">
+          <button>→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Arôme Café · All rights reserved · Built with ♥ for Future Interns Task 3</p>
+      <p style="margin-top:6px;font-size:0.7rem;opacity:0.5;">Website designed by Uma</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/919876543210" class="whatsapp-fab" target="_blank" aria-label="WhatsApp">
+    <span>💬</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
