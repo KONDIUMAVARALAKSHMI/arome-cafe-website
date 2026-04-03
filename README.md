@@ -1,18 +1,19 @@
 # ☕ Arôme Café — Website Project
 
+## 🔗 Live Demo
+
+https://kondiumavaralakshmi.github.io/arome-cafe-website/
+
 ### Future Interns · Full Stack Web Development · Task 3 (2026)
 
 ---
 
 ## 📁 Project Files
 
-```
-arome-cafe/
-├── index.html      ← Main website (open this in your browser)
-├── style.css       ← All styles (750+ lines, fully responsive)
-├── script.js       ← Interactivity (scroll animations, tabs, form)
-└── README.md       ← This file (pitch + documentation)
-```
+index.html
+style.css
+script.js
+README.md
 
 ---
 
